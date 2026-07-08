@@ -1,6 +1,6 @@
 ## Live Demo
 
-https://smart-lender-gmxw.onrender.com
+https://smartfund-1.onrender.com/
 # Smart Lender
 
 Smart Lender is a Machine Learning-based Loan Eligibility Prediction System.
