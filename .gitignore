@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.db
+Flask/Loan_Report.pdf
+.ruff_cache/
